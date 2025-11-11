@@ -1,0 +1,30 @@
+# Build artifacts
+bin/
+obj/
+TestResults/
+**/bin/
+**/obj/
+
+# IDE settings
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage
+*.coverage
+*.coveragexml
+coverage*
+
+# Generated
+launchSettings.json

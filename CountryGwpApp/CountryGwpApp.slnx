@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="../CountryGwpApp.Api.Tests/CountryGwpApp.Api.Tests.csproj" />
+  <Project Path="../CountryGwpApp.Data/CountryGwpApp.Data.csproj" />
+  <Project Path="../CountryGwpApp.Services.Tests/CountryGwpApp.Services.Tests.csproj" />
+  <Project Path="../CountryGwpApp.Services/CountryGwpApp.Services.csproj" />
+  <Project Path="CountryGwpApp.csproj" />
+</Solution>
